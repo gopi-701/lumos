@@ -2,17 +2,6 @@
 
 A full-stack discussion platform built with Node.js, Express, MongoDB, and React. This project features a modern dark theme UI and supports nested threading for comments.
 
-## Tech Stack
-
-### Backend
-- Node.js
-- Express.js
-- MongoDB (Mongoose)
-
-### Frontend
-- React (Vite)
-- Tailwind CSS v4
-- DiceBear API (for avatars)
 
 ## Features
 
@@ -25,7 +14,7 @@ A full-stack discussion platform built with Node.js, Express, MongoDB, and React
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js 
 - MongoDB running locally or a connection string
 
 ### Backend Setup
@@ -38,7 +27,7 @@ A full-stack discussion platform built with Node.js, Express, MongoDB, and React
 
 3. Configure Environment Variables:
    Create a .env file in the backend directory with the following:
-   MONGO_URI=mongodb://localhost:27017/lumos
+   MONGO_URI=YOUR_MONGO_URI
    PORT=5001
 
 4. Start the server:
